@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare two-robot warehouse routes against an exact solver. Scrub a trace, test your own plan and explore cases where priority planning fails.">
+  <title>Aisle · Warehouse routing benchmark</title>
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/compare.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="./"><img width="34" height="34" src="./assets/mark.svg" alt="">aisle</a>
+      <a id="manual" href="./lab.html">Manual control</a>
+      <a class="git" href="https://github.com/rizamohamedt/aisle" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="wrap research">
+    <div class="heading">
+      <div>
+        <div class="eyebrow" id="number">Warehouse routing benchmark</div>
+        <h1 id="caseName">Route comparison</h1>
+      </div>
+      <div class="picker">
+        <button id="prev" aria-label="Previous case">←</button>
+        <label><span class="sr">Choose case</span><select id="levels"></select></label>
+        <button id="next" aria-label="Next case">→</button>
+      </div>
+    </div>
+    <p class="insight" id="insight"></p>
+    <div class="dual">
+      <section class="paper">
+        <div class="line"><h2>Joint search</h2><b class="measure" id="exact"></b></div>
+        <div class="trace"><svg id="left" role="img"></svg></div>
+      </section>
+      <section class="paper">
+        <div class="line"><h2 id="competitor">Priority planning</h2><b class="measure" id="other"></b></div>
+        <div class="trace"><svg id="right" role="img"></svg></div>
+      </section>
+    </div>
+    <div class="transport">
+      <button id="run">▶ Run</button>
+      <button id="back" aria-label="Back one tick">←</button>
+      <button id="forward" aria-label="Forward one tick">→</button>
+      <label class="sr" for="time">Simulation tick</label>
+      <input id="time" type="range" min="0" max="0" value="0">
+      <output id="timeLabel" for="time"></output>
+    </div>
+    <div class="line trace-info">
+      <p id="notes"></p>
+      <button id="custom">Test your plan ↗</button>
+    </div>
+    <section aria-label="Benchmark results">
+      <div class="line table-title">
+        <h2>Benchmark suite</h2>
+        <a href="https://github.com/rizamohamedt/aisle#the-math" target="_blank" rel="noopener">Read the math ↗</a>
+      </div>
+      <table>
+        <thead><tr><th>Case</th><th>Optimal</th><th>Priority</th><th>Gap</th></tr></thead>
+        <tbody id="results"></tbody>
+      </table>
+    </section>
+    <footer><p>Two robots. One clock.</p><a href="https://github.com/rizamohamedt/aisle#test-a-planner">Test a planner ↗</a></footer>
+  </main>
+  <dialog id="input" aria-labelledby="customTitle">
+    <form id="check">
+      <div class="line"><h2 id="customTitle">Test a plan</h2><button id="cancel" type="button" aria-label="Close">✕</button></div>
+      <label for="commands">One pair per tick, A then B. Use U R D L or a period to wait. For example, <code>RL</code> moves A right and B left.</label>
+      <textarea id="commands" maxlength="5000" rows="4" placeholder="RL RL RU …" required spellcheck="false"></textarea>
+      <button type="button" id="useOptimal">Load optimal moves</button>
+      <p id="problem" role="alert"></p>
+      <button class="close">Compare with optimal</button>
+    </form>
+  </dialog>
+  <noscript>Enable JavaScript to compare trajectories, or run the CLI linked on GitHub.</noscript>
+</body>
+</html>

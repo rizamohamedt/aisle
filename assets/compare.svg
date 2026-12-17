@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1708 596" width="1708" height="596" font-family="Arial,sans-serif">
+  <title>Short Cut. Joint planning takes 11 ticks. Priority planning takes 13.</title>
+  <rect width="1708" height="596" rx="24" fill="#f4f5ed"/>
+  <defs><g id="deck"><defs>
+    <g id="crate" stroke-linejoin="round">
+    <rect x="-39" y="-27" width="80" height="64" rx="4" fill="#222b2d" opacity=".16"/>
+    <rect x="-39" y="-29" width="78" height="63" rx="3" fill="#344047"/>
+    <rect x="-37" y="-27" width="74" height="57" rx="2" fill="#748185"/>
+    <path d="M-33 -25H33V31H-33Z" fill="#b4814d"/>
+    <path d="M-33 18H33V29H-33Z" fill="#bd8957"/>
+    <rect x="-33" y="-34" width="66" height="53" rx="2" fill="#e7b77c" stroke="#a17449" stroke-width="1.3"/>
+    <path d="M-32 -33H32V-30H-32Z" fill="#f7d59e"/>
+    <path d="M-32 -9H32M-32 -6H32" stroke="#ca945c" stroke-width="1.5"/>
+    <path d="M-6 -34H6V19H-6Z" fill="#f8d9a3"/>
+    <path d="M-6 19H6V31H-6Z" fill="#d4a46c"/>
+    <rect x="10" y="-28" width="17" height="11" rx="1" fill="#fff7da"/>
+    <path d="M13 -26v6m2 -6v6m3 -6v6m1 -6v6m3 -6v6m2 -6v6" stroke="#634b33" stroke-width="1"/>
+    <path d="M-24 11V2m-3 3 3 -3 3 3m5 6V2m-3 3 3 -3 3 3" fill="none" stroke="#916332" stroke-width="1.6"/>
+    <path d="M-37 28H37" stroke="#5c6768" stroke-width="4"/>
+    <path d="M-36 27H36" stroke="#a3aeae" stroke-width="1.3"/>
+  </g><g id="unit-A">
+    <ellipse cx="2" cy="21" rx="34" ry="12" fill="#253334" opacity=".22"/>
+    <rect x="-33" y="-17" width="66" height="39" rx="7" fill="#1b292b"/>
+    <path d="M-31 -8H31V19Q31 29 21 29H-21Q-31 29 -31 19Z" fill="#b6320d" stroke="#233335" stroke-width="2"/>
+    <rect x="-31" y="-29" width="62" height="49" rx="12" fill="#ef5823" stroke="#1c3032" stroke-width="2"/>
+    <path d="M-25 -23Q-23 -26 -18 -26H18Q22 -26 25 -23" fill="none" stroke="#ffd8c1" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-21" y="-22" width="42" height="35" rx="7" fill="none" stroke="#b6320d" stroke-width="1.5"/>
+    <rect x="-16" y="17" width="32" height="10" rx="4" fill="#162528"/>
+    <path d="M-10 22h4m12 0h4" stroke="#f5fabe" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M-27 -11v11m54 -11v11" stroke="#b6320d" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27" fill="white">A</text>
+  </g><g id="unit-B">
+    <ellipse cx="2" cy="21" rx="34" ry="12" fill="#253334" opacity=".22"/>
+    <rect x="-33" y="-17" width="66" height="39" rx="7" fill="#1b292b"/>
+    <path d="M-31 -8H31V19Q31 29 21 29H-21Q-31 29 -31 19Z" fill="#025251" stroke="#233335" stroke-width="2"/>
+    <rect x="-31" y="-29" width="62" height="49" rx="12" fill="#008783" stroke="#1c3032" stroke-width="2"/>
+    <path d="M-25 -23Q-23 -26 -18 -26H18Q22 -26 25 -23" fill="none" stroke="#bcece4" stroke-width="2" stroke-linecap="round"/>
+    <rect x="-21" y="-22" width="42" height="35" rx="7" fill="none" stroke="#025251" stroke-width="1.5"/>
+    <rect x="-16" y="17" width="32" height="10" rx="4" fill="#162528"/>
+    <path d="M-10 22h4m12 0h4" stroke="#f5fabe" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M-27 -11v11m54 -11v11" stroke="#025251" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="0" y="5" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="27" fill="white">B</text>
+  </g><g id="dock-A">
+    <rect x="-39" y="-33" width="78" height="66" rx="4" fill="#ffd8c1"/>
+    <rect x="-34" y="-28" width="68" height="56" rx="4" fill="none" stroke="#ef5823" stroke-width="2.5" stroke-dasharray="7 4"/>
+    <text y="4" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#b6320d">A</text>
+    <text y="18" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" letter-spacing="1" fill="#b6320d">DOCK</text>
+  </g><g id="dock-B">
+    <rect x="-39" y="-33" width="78" height="66" rx="4" fill="#bcece4"/>
+    <rect x="-34" y="-28" width="68" height="56" rx="4" fill="none" stroke="#008783" stroke-width="2.5" stroke-dasharray="7 4"/>
+    <text y="4" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#025251">B</text>
+    <text y="18" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" letter-spacing="1" fill="#025251">DOCK</text>
+  </g>
+    <pattern id="stripes" patternUnits="userSpaceOnUse" width="18" height="18" patternTransform="rotate(38)">
+      <path d="M0 0h9v18H0Z" fill="#e8af32"/>
+    </pattern>
+  </defs>
+  <rect x="-8" y="0" width="808" height="471" rx="10" fill="#263637"/>
+  <rect x="-8" y="-8" width="808" height="472" rx="10" fill="#465553"/>
+  <rect width="792" height="456" fill="#b6bbb5"/>
+  <g transform="translate(44 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(132 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(220 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(308 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(396 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(484 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(572 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(660 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(748 38)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(44 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(132 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(220 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(308 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(396 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(484 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(572 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(660 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(748 114)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(44 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#dock-B"/></g><g transform="translate(132 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(220 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(308 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(396 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(484 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(572 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(660 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(748 190)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#dock-A"/></g><g transform="translate(44 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(132 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(220 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(308 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(396 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(484 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(572 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(660 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(748 266)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(44 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(132 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(220 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(308 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(396 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(484 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(572 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(660 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><use href="#crate"/></g><g transform="translate(748 342)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(44 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(132 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(220 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(308 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(396 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(484 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(572 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(660 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g><g transform="translate(748 418)">
+      <rect x="-43.5" y="-37.5" width="87" height="75" rx="2" fill="#ecece4"/><circle r="2" fill="#b5b9af"/></g>
+  <path d="M1 -7H65V-2H1Z M727 -7h64v5h-64Z M1 458h64v5H1Z M727 458h64v5h-64Z" fill="url(#stripes)"/></g></defs>
+  <g transform="translate(40, 98)">
+    <text x="0" y="-36" fill="#202d2b" font-weight="bold" font-size="35">Joint search</text>
+    <text x="792" y="-36" text-anchor="end" fill="#006961" font-family="monospace" font-size="28">11 ticks</text>
+    <use href="#deck"/>
+    <polyline points="132,184 220,184 220,184 220,108 308,108 396,108 484,108 572,108 572,184 660,184 748,184 748,184" stroke="#e44d12"
+      opacity=".7" stroke-width="5" stroke-dasharray="5 8" stroke-linecap="round" fill="none"/><polyline points="660,196 572,196 572,120 484,120 396,120 396,44 396,120 308,120 220,120 220,196 132,196 44,196" stroke="#007670"
+      opacity=".7" stroke-width="5" stroke-dasharray="5 8" stroke-linecap="round" fill="none"/>
+    <g transform="translate(132 190)">
+    <animateTransform attributeName="transform" type="translate" dur="8.84s"
+      values="132 190;132 190;132 190;220 190;220 190;220 190;220 190;220 114;220 114;308 114;308 114;396 114;396 114;484 114;484 114;572 114;572 114;572 190;572 190;660 190;660 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190" repeatCount="indefinite"/>
+    <use href="#unit-A"/>
+  </g>
+    <g transform="translate(660 190)">
+    <animateTransform attributeName="transform" type="translate" dur="8.84s"
+      values="660 190;660 190;660 190;572 190;572 190;572 114;572 114;484 114;484 114;396 114;396 114;396 38;396 38;396 114;396 114;308 114;308 114;220 114;220 114;220 190;220 190;132 190;132 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190" repeatCount="indefinite"/>
+    <use href="#unit-B"/>
+  </g>
+  </g><g transform="translate(876, 98)">
+    <text x="0" y="-36" fill="#202d2b" font-weight="bold" font-size="35">Priority planning</text>
+    <text x="792" y="-36" text-anchor="end" fill="#b73d12" font-family="monospace" font-size="28">13 ticks</text>
+    <use href="#deck"/>
+    <polyline points="132,184 220,184 220,108 308,108 396,108 484,108 572,108 572,184 660,184 748,184 748,184 748,184 748,184 748,184" stroke="#e44d12"
+      opacity=".7" stroke-width="5" stroke-dasharray="5 8" stroke-linecap="round" fill="none"/><polyline points="660,196 572,196 572,272 572,348 572,424 484,424 396,424 308,424 220,424 220,348 220,272 220,196 132,196 44,196" stroke="#007670"
+      opacity=".7" stroke-width="5" stroke-dasharray="5 8" stroke-linecap="round" fill="none"/>
+    <g transform="translate(132 190)">
+    <animateTransform attributeName="transform" type="translate" dur="8.84s"
+      values="132 190;132 190;132 190;220 190;220 190;220 114;220 114;308 114;308 114;396 114;396 114;484 114;484 114;572 114;572 114;572 190;572 190;660 190;660 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190;748 190" repeatCount="indefinite"/>
+    <use href="#unit-A"/>
+  </g>
+    <g transform="translate(660 190)">
+    <animateTransform attributeName="transform" type="translate" dur="8.84s"
+      values="660 190;660 190;660 190;572 190;572 190;572 266;572 266;572 342;572 342;572 418;572 418;484 418;484 418;396 418;396 418;308 418;308 418;220 418;220 418;220 342;220 342;220 266;220 266;220 190;220 190;132 190;132 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190;44 190" repeatCount="indefinite"/>
+    <use href="#unit-B"/>
+  </g>
+  </g>
+</svg>

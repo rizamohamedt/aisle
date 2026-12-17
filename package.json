@@ -1,0 +1,16 @@
+{
+  "name": "@rizamohamedt/aisle",
+  "version": "0.1.0",
+  "description": "Test two-robot warehouse routing with an exact solver, reproducible counterexamples and synchronized replays.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:rizamohamedt/aisle",
+  "engines": { "node": ">=20" },
+  "bin": { "aisle": "./cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "bench": "node cli.js bench",
+    "start": "node serve.js"
+  }
+}

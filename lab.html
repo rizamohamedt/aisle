@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Steer two warehouse robots to their docks in the fewest ticks. Ten puzzles, a head-to-head benchmark and an exact solver.">
+  <title>Aisle · Warehouse routing puzzles</title>
+  <link rel="icon" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./src/play.js"></script>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="./"><img width="34" height="34" src="./assets/mark.svg" alt="">aisle</a>
+      <a id="bench" href="./">Compare</a><button id="help">How to play</button>
+      <a class="git" href="https://github.com/rizamohamedt/aisle" target="_blank" rel="noopener">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <div class="heading">
+      <div>
+        <div class="eyebrow" id="number">WAREHOUSE ROUTING</div>
+        <h1 id="title">Aisle</h1>
+      </div>
+      <div class="picker">
+        <button id="prev" aria-label="Previous puzzle">←</button>
+        <label><span class="sr">Choose puzzle</span><select id="levels"></select></label>
+        <button id="next" aria-label="Next puzzle">→</button>
+      </div>
+    </div>
+    <div class="game">
+      <section class="paper" aria-label="Warehouse floor">
+        <div class="telemetry">
+          <div>Tick <b id="tick">00</b></div>
+          <div>Optimal <b id="target">–</b></div>
+          <div>Your best <b id="best">–</b></div>
+        </div>
+        <div class="canvas">
+          <svg id="board" role="img" aria-label="Warehouse"></svg>
+        </div>
+        <div id="gates" hidden></div>
+        <div class="playback">
+          <button id="watch"><span aria-hidden="true">▶</span> Watch optimal</button>
+          <button id="hint">Hint</button>
+          <button id="undo">↶ Undo</button>
+          <button id="reset">Reset</button>
+        </div>
+      </section>
+      <section class="console" aria-label="Robot controls">
+        <div class="console-head">
+          <h2 id="turn">Plan the next tick</h2>
+          <span id="mode">Manual</span>
+        </div>
+        <p class="intro">Choose a move for each robot. Reach the matching docks together or one at a time.</p>
+        <div id="pads"></div>
+        <button id="advance">Advance tick <kbd>↵</kbd></button>
+        <div id="message" role="status"></div>
+      </section>
+    </div>
+    <section id="timeline" aria-label="Plan">
+      <div class="line">
+        <h2>Move log</h2>
+        <button id="copy" disabled>Copy plan</button>
+      </div>
+      <div id="log"></div>
+    </section>
+    <footer>
+      <p>Two robots. One clock.</p>
+      <a href="https://github.com/rizamohamedt/aisle#the-math" target="_blank" rel="noopener">Read the math ↗</a>
+    </footer>
+  </main>
+  <dialog id="rules" aria-labelledby="rule-title">
+    <form method="dialog">
+      <div class="line"><h2 id="rule-title">How to play</h2><button aria-label="Close">✕</button></div>
+      <p>Send the orange robot to dock A and the teal robot to dock B in as few ticks as possible.</p>
+      <ul>
+        <li>Choose a direction or wait for each robot, then advance. Both move at the same time. Each new tick starts with both set to wait.</li>
+        <li>You can follow into a vacated tile. Sharing a tile, swapping places head-on and crossing a crate are forbidden.</li>
+        <li>Once a robot reaches its own dock, it parks there permanently.</li>
+        <li>A striped gate marked <b>NEXT</b> closes on the next tick. You may leave a closing tile, but cannot enter or wait on it.</li>
+        <li>Watch the shortest route at any time. Your manual progress is saved while you watch. Replays never count toward your best.</li>
+      </ul>
+      <p><b>Keyboard</b> · WASD for A, arrows for B. Press the same direction again to wait. Enter advances, Z undoes, R resets.</p>
+      <button class="close">Got it</button>
+    </form>
+  </dialog>
+  <noscript>Enable JavaScript to play, or use the command-line solver on GitHub.</noscript>
+</body>
+</html>
