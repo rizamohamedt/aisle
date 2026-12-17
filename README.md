@@ -97,13 +97,13 @@ This is a finite instance of [multi-agent pathfinding](https://arxiv.org/abs/190
 Let $G=(V,E)$ be the graph of walkable cells joined by horizontal and vertical edges. Agent $i$ starts at $s_i$, docks at $g_i$ and occupies $p_i(t)$ at tick $t$. Write $C_t$ for the cells closed on arrival at tick $t$.
 
 $$
-T^\star = \min_{p_A,p_B} \max_{i \in \{A,B\}} \min\{t \ge 0 \mid p_i(t)=g_i\}
+T^\star = \min_{p_A,p_B} \max_{i \in \lbrace A,B\rbrace} \min\lbrace t \ge 0 \mid p_i(t)=g_i\rbrace
 $$
 
 From $p_i(0)=s_i$, a robot can wait or move to an open neighbor. At its own dock the only action is wait.
 
 $$
-p_i(t+1)\in \bigl(N_G(p_i(t))\cup\{p_i(t)\}\bigr)\setminus C_{t+1}
+p_i(t+1)\in \bigl(N_G(p_i(t))\cup\lbrace p_i(t)\rbrace\bigr)\setminus C_{t+1}
 $$
 
 The [transition function](src/engine.js) forbids vertex collisions and simultaneous head-on swaps. Following a robot into a tile it vacates is legal.
@@ -129,10 +129,10 @@ With $n=|V|$, there are at most $(H+1)n(n-1)$ distinct keys and at most $5^2=25$
 
 **Prioritized planning** fixes one shortest solo path for the leader, reserves its trajectory including its parked position, then finds the follower's shortest compatible path. It tries both orders and keeps the better feasible result. Ties within a search layer favor moves closer to the dock by Manhattan distance, then `U R D L .`. Other choices among equally short leader paths can change the baseline.
 
-**A*** uses static reverse shortest-path distances with all gates open. The slower individual trip bounds the remaining joint time from below.
+**A\*** uses static reverse shortest-path distances with all gates open. The slower individual trip bounds the remaining joint time from below.
 
 $$
-h(q)=\max\{d_G(p_A,g_A),d_G(p_B,g_B)\}\le T^\star_{\mathrm{remaining}}(q)
+h(q)=\max\lbrace d_G(p_A,g_A),d_G(p_B,g_B)\rbrace\le T^\star_{\mathrm{remaining}}(q)
 $$
 
 Each distance can decrease by at most one in a tick. Their maximum is consistent, so the Python solver can use it to prioritize promising joint states while preserving optimality.
